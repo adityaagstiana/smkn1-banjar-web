@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="logo.png">
+    <title>Fasilitas - SMA Harapan Bangsa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-blue-800 text-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center">
+                <img src="logo.png" alt="SMKN 1 BANJAR" class="h-12 w-auto">
+            <span class="ml-3 text-2xl font-bold">SMKN 1 BANJAR</span></a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="aditya-nav-link">Beranda</a>
+                <a href="profil.html" class="aditya-nav-link">Profil</a>
+                <a href="program.html" class="aditya-nav-link">Program</a>
+                <a href="ekstrakurikuler.html" class="nav-link">Ekstrakurikuler</a>
+                <a href="fasilitas.html" class="aditya-nav-link active">Fasilitas</a>
+                <a href="galeri.html" class="aditya-nav-link">Galeri</a>
+                <a href="buku-tamu.html" class="aditya-nav-link">Buku Tamu</a>
+                <a href="kontak.html" class="aditya-nav-link">Kontak</a>
+            </div>
+            <button id="aditya-menu-toggle" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </nav>
+        <div id="aditya-menu-mobile" class="hidden md:hidden bg-blue-700">
+            <a href="index.html" class="block px-6 py-3">Beranda</a>
+            <a href="profil.html" class="block px-6 py-3">Profil</a>
+            <a href="program.html" class="block px-6 py-3">Program</a>
+            <a href="ekstrakurikuler.html" class="block px-6 py-3">Ekstrakurikuler</a>
+            <a href="fasilitas.html" class="block px-6 py-3">Fasilitas</a>
+            <a href="galeri.html" class="block px-6 py-3">Galeri</a>
+            <a href="buku-tamu.html" class="block px-6 py-3">Buku Tamu</a>
+            <a href="kontak.html" class_content="block px-6 py-3">Kontak</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="fasilitas">
+            <h2 class="text-4xl font-bold text-blue-800 mb-8 text-center">Fasilitas Sekolah</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="perpustakaan.jpg" alt="Perpustakaan" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <h4 class="font-bold text-xl mb-2">Perpustakaan Modern</h4>
+                        <p class="text-gray-700">Koleksi buku lengkap, ruang baca nyaman...</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="lab.jpg" alt="Laboratorium" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <h4 class="font-bold text-xl mb-2">Laboratorium </h4>
+                        <p class="text-gray-700">Peralatan modern dan lengkap...</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="aula.jpg" alt="Aula" class="w-full h-56 object-cover">
+                    <div class="p-5"><h4 class="font-bold text-xl mb-2">Aula Serbaguna</h4><p class="text-gray-700">Kapasitas 500 orang...</p></div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="kantin.jpg" alt="Kantin" class="w-full h-56 object-cover">
+                    <div class="p-5"><h4 class="font-bold text-xl mb-2">Kantin Sehat</h4><p class="text-gray-700">Menyediakan makanan bersih...</p></div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="lapangan.jpg" alt="Lapangan Olahraga" class="w-full h-56 object-cover">
+                    <div class="p-5"><h4 class="font-bold text-xl mb-2">Lapangan Olahraga</h4><p class="text-gray-700">Lapangan futsal, basket, voli...</p></div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="indoor.jpg" alt="Ruang Musik" class="w-full h-56 object-cover">
+                    <div class="p-5"><h4 class="font-bold text-xl mb-2">Lapangan indoor</h4><p class="text-gray-700">Kapasitas 1000 orang...</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="bg-gray-900 text-gray-300 p-8 mt-16">
+        <div class="container mx-auto grid md:grid-cols-3 gap-8">
+            <div>
+                <h4 class="font-bold text-lg text-white mb-3">SMKN 1 BANJAR</h4>
+                <p class="text-sm">Membentuk Generasi Emas, Cerdas, dan Berkarakter.</p>
+                <div class="flex space-x-4 mt-4">
+                    <a href="https://www.facebook.com/SMKNesaba?locale=id_ID" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f fa-lg"></i></a>
+                    <a href="https://www.instagram.com/smknegeri1banjar?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="text-gray-400 hover:text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="https://www.youtube.com/@smkn1banjar" class="text-gray-400 hover:text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    <a href="https://x.com/smkn1banjar?s=20" class="text-gray-400 hover:text-white"><i class="fab fa-x-twitter fa-lg"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg text-white mb-3">Link Cepat</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="profil.html" class="hover:underline">Visi & Misi</a></li>
+                    <li><a href="program.html" class="hover:underline">Program Akademik</a></li>
+                    <li><a href="ekstrakurikuler.html" class="hover:underline">Ekstrakurikuler</a></li>
+                    <li><a href="kontak.html" class="hover:underline">Peta Lokasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg text-white mb-3">Hubungi Kami</h4>
+                <ul class="space-y-2 text-sm">
+                    <li class="flex items-center"><i class="fas fa-map-marker-alt mr-2"></i> Jl. KH Mustofa Lingk. Parung Lesang RT 05 RW 10, Kec. Banjar, Kota Banjar, Prov. Jawa Barat</li>
+                    <li class="flex items-center"><i class="fas fa-phone mr-2"></i>  (0265) 741722</li>
+                    <li class="flex items-center"><i class="fas fa-envelope mr-2"></i> smkn1banjar@gmail.com</li>
+                </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-500">
+            <p>&copy; 2025 SMKN 1 BANJAR. Seluruh Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

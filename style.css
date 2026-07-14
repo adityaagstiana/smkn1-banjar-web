@@ -1,0 +1,30 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.aditya-nav-link {
+    color: #dbeafe;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding-bottom: 4px;
+}
+
+.aditya-nav-link:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #facc15;
+}
+
+.aditya-nav-link.active {
+    color: #ffffff;
+    font-weight: 700;
+    border-bottom: 2px solid #facc15;
+}
+
+article {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
